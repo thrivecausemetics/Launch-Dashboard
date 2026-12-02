@@ -5,10 +5,10 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-01",
+  "lastRun": "2026-12-02",
   "rulesVersion": 2,
   "lastDigest": "2026-11-30",
-  "dataCutoff": "2026-11-30",
+  "dataCutoff": "2026-12-01",
   "alerts": {
     "gap|Giving Tuesday": {
       "rank": -1,
@@ -38,12 +38,6 @@
       "rank": -1,
       "title": "IRL Black Friday Event is live but not on the dashboard",
       "firstSeen": "2026-11-27",
-      "lastPosted": "2026-11-30"
-    },
-    "gap|[US/CA] 11/26 to 11/30 Cyber 5 | 20% off Sitewide + FREE Shipping + free full size BEB (Pick your Shade) at $85 / C$120": {
-      "rank": -1,
-      "title": "[US/CA] 11/26 to 11/30 Cyber 5 | 20% off Sitewide + FREE Shipping + free full size BEB (Pick your Shade) at $85 / C$120 is live but not on the dashboard",
-      "firstSeen": "2026-11-26",
       "lastPosted": "2026-11-30"
     },
     "gap|Holiday Phase 3: Cyber 5 Begins": {
@@ -84,7 +78,7 @@
     },
     "beb-grace-hope|oos-soon:us:TVG6670": {
       "rank": 1,
-      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in US (.com) in ~20 days",
+      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in US (.com) in ~19 days",
       "firstSeen": "2026-12-01",
       "lastPosted": "2026-12-01"
     },
@@ -102,7 +96,7 @@
     },
     "eyeshadow-quads-drop-2|oos-soon:ca:TVG6730": {
       "rank": 1,
-      "title": "Classic Pinks (Focus Eyeshadow\u2122 Palette) runs out in Canada (.ca) in ~16 days",
+      "title": "Classic Pinks (Focus Eyeshadow\u2122 Palette) runs out in Canada (.ca) in ~14 days",
       "firstSeen": "2026-11-30",
       "lastPosted": "2026-11-30"
     },
@@ -130,6 +124,12 @@
       "firstSeen": "2026-11-30",
       "lastPosted": "2026-11-30"
     },
+    "triple-threat-reform|oos-soon:us:TVG4900": {
+      "rank": 1,
+      "title": "Joy (Triple Threat\u2122 Highlighter Stick) runs out in US (.com) in ~15 days",
+      "firstSeen": "2026-12-02",
+      "lastPosted": "2026-12-02"
+    },
     "triple-threat-reform|oos-soon:ca:TVG4961": {
       "rank": 1,
       "title": "Kaisa (Triple Threat\u2122 Blush Stick) runs out in Canada (.ca) in ~19 days",
@@ -138,7 +138,7 @@
     },
     "triple-threat-reform|oos-soon:us:TVG4961": {
       "rank": 1,
-      "title": "Kaisa (Triple Threat\u2122 Blush Stick) runs out in US (.com) in ~18 days",
+      "title": "Kaisa (Triple Threat\u2122 Blush Stick) runs out in US (.com) in ~17 days",
       "firstSeen": "2026-12-01",
       "lastPosted": "2026-12-01"
     },
@@ -150,7 +150,7 @@
     },
     "lasting-mark-lip-stain|oos-soon:us:TVG7250": {
       "rank": 1,
-      "title": "Daniella (Lasting Mark\u2122 Lip-Defining Stain) runs out in US (.com) in ~8 days",
+      "title": "Daniella (Lasting Mark\u2122 Lip-Defining Stain) runs out in US (.com) in ~7 days",
       "firstSeen": "2026-11-28",
       "lastPosted": "2026-11-30"
     },
@@ -166,26 +166,16 @@
       "firstSeen": "2026-11-11",
       "lastPosted": "2026-11-30"
     },
-    "psl-pout-hero|recent-behind:TBB013": {
-      "rank": 3,
-      "title": "Pumpkin Spice Latte (Pout Hero\u2122 Liquid Balm Lip Treatment) is behind plan over the last 7 days",
-      "firstSeen": "2026-09-24",
-      "lastPosted": "2026-11-30"
-    },
     "beb-grace-hope|pacing": {
       "rank": 4,
       "title": "The whole launch is pacing behind plan",
       "firstSeen": "2026-12-01",
       "lastPosted": "2026-12-01"
-    },
-    "psl-pout-hero|pacing": {
-      "rank": 4,
-      "title": "The whole launch is pacing behind plan",
-      "firstSeen": "2026-09-24",
-      "lastPosted": "2026-11-30"
     }
   },
   "resolvedToday": [
-    "Liliana (Sheer Strength\u00ae Lip-Plumping Peptide Gloss) is out of stock in US (.com)"
+    "[US/CA] 11/26 to 11/30 Cyber 5 | 20% off Sitewide + FREE Shipping + free full size BEB (Pick your Shade) at $85 / C$120 is live but not on the dashboard",
+    "Pumpkin Spice Latte (Pout Hero\u2122 Liquid Balm Lip Treatment) is behind plan over the last 7 days",
+    "The whole launch is pacing behind plan"
   ]
 }

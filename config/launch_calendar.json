@@ -90,16 +90,6 @@
       "asana_url": "https://app.asana.com/1/15251267373658/project/1216777821260255/task/1216777821260273"
     },
     {
-      "name": "[US/CA] 11/26 to 11/30 Cyber 5 | 20% off Sitewide + FREE Shipping + free full size BEB (Pick your Shade) at $85 / C$120",
-      "slug": "us-ca-11-26-to-11-30-cyber-5-20-off-sitewide-free-shipping-free-full-size-beb-pick-your-shade-at-85-c-120",
-      "launch_date": "2026-11-26",
-      "internal_date": null,
-      "section": "GTM Campaigns",
-      "completed": false,
-      "asana_gid": "1219256534550830",
-      "asana_url": "https://app.asana.com/1/15251267373658/project/1120057103120203/task/1219256534550830"
-    },
-    {
       "name": "Black Friday",
       "slug": "black-friday",
       "launch_date": "2026-11-27",
@@ -160,8 +150,8 @@
       "asana_url": "https://app.asana.com/1/15251267373658/project/1120057103120203/task/1219989375745890"
     },
     {
-      "name": "[US/CA] 12/12 to 12/13 | Last Chance: 20% off sitewide + free shipping (CA free shipping over C$49)",
-      "slug": "us-ca-12-12-to-12-13-last-chance-20-off-sitewide-free-shipping-ca-free-shipping-over-c-49",
+      "name": "[US/CA] 12/12 to 12/13 | Surprise! 20% off sitewide + free shipping (CA free shipping over C$49)",
+      "slug": "us-ca-12-12-to-12-13-surprise-20-off-sitewide-free-shipping-ca-free-shipping-over-c-49",
       "launch_date": "2026-12-13",
       "internal_date": null,
       "section": "GTM Campaigns",
@@ -212,12 +202,6 @@
       "asana_url": "https://app.asana.com/1/15251267373658/project/1216777821260255/task/1216777821260273"
     },
     {
-      "name": "[US/CA] 11/26 to 11/30 Cyber 5 | 20% off Sitewide + FREE Shipping + free full size BEB (Pick your Shade) at $85 / C$120",
-      "launch_date": "2026-11-26",
-      "section": "GTM Campaigns",
-      "asana_url": "https://app.asana.com/1/15251267373658/project/1120057103120203/task/1219256534550830"
-    },
-    {
       "name": "Black Friday",
       "launch_date": "2026-11-27",
       "section": "GTM Campaigns",
@@ -254,7 +238,7 @@
       "asana_url": "https://app.asana.com/1/15251267373658/project/1120057103120203/task/1219989375745890"
     },
     {
-      "name": "[US/CA] 12/12 to 12/13 | Last Chance: 20% off sitewide + free shipping (CA free shipping over C$49)",
+      "name": "[US/CA] 12/12 to 12/13 | Surprise! 20% off sitewide + free shipping (CA free shipping over C$49)",
       "launch_date": "2026-12-13",
       "section": "GTM Campaigns",
       "asana_url": "https://app.asana.com/1/15251267373658/project/1120057103120203/task/1219989607707163"
