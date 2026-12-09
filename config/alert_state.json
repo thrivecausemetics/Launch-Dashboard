@@ -5,10 +5,10 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-08",
+  "lastRun": "2026-12-09",
   "rulesVersion": 2,
   "lastDigest": "2026-12-07",
-  "dataCutoff": "2026-12-07",
+  "dataCutoff": "2026-12-08",
   "alerts": {
     "gap|Giving Tuesday": {
       "rank": -1,
@@ -84,20 +84,8 @@
     },
     "beb-grace-hope|oos-soon:us:TVG6660": {
       "rank": 1,
-      "title": "Hope (Brilliant Eye Brightener\u2122) runs out in US (.com) in ~11 days",
+      "title": "Hope (Brilliant Eye Brightener\u2122) runs out in US (.com) in ~6 days",
       "firstSeen": "2026-12-01",
-      "lastPosted": "2026-12-07"
-    },
-    "eyeshadow-quads-drop-2|oos-soon:ca:TVG6740": {
-      "rank": 1,
-      "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) runs out in Canada (.ca) in ~18 days",
-      "firstSeen": "2026-11-27",
-      "lastPosted": "2026-12-07"
-    },
-    "triple-threat-reform|oos-soon:us:TVG4900": {
-      "rank": 1,
-      "title": "Joy (Triple Threat\u2122 Highlighter Stick) runs out in US (.com) in ~19 days",
-      "firstSeen": "2026-12-02",
       "lastPosted": "2026-12-07"
     },
     "beb-grace-hope|recent-behind:TVG6670": {
@@ -118,12 +106,6 @@
       "firstSeen": "2026-12-08",
       "lastPosted": "2026-12-08"
     },
-    "beb-grace-hope|pacing": {
-      "rank": 4,
-      "title": "The whole launch is pacing behind plan",
-      "firstSeen": "2026-12-01",
-      "lastPosted": "2026-12-07"
-    },
     "psl-pout-hero|pacing": {
       "rank": 4,
       "title": "The whole launch is pacing behind plan",
@@ -132,8 +114,8 @@
     }
   },
   "resolvedToday": [
-    "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~21 days",
-    "Nina (Triple Threat\u2122 Blush Stick) runs out in US (.com) in ~19 days",
-    "Daniella (Lasting Mark\u2122 Lip-Defining Stain) runs out in US (.com) in ~21 days"
+    "Signature Plums (Focus Eyeshadow\u2122 Palette) runs out in Canada (.ca) in ~18 days",
+    "Joy (Triple Threat\u2122 Highlighter Stick) runs out in US (.com) in ~19 days",
+    "The whole launch is pacing behind plan"
   ]
 }
