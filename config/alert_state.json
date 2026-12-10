@@ -5,10 +5,10 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-09",
+  "lastRun": "2026-12-10",
   "rulesVersion": 2,
   "lastDigest": "2026-12-07",
-  "dataCutoff": "2026-12-08",
+  "dataCutoff": "2026-12-09",
   "alerts": {
     "gap|Giving Tuesday": {
       "rank": -1,
@@ -40,23 +40,11 @@
       "firstSeen": "2026-11-27",
       "lastPosted": "2026-12-07"
     },
-    "gap|Holiday Phase 3: Cyber 5 Begins": {
-      "rank": -1,
-      "title": "Holiday Phase 3: Cyber 5 Begins is live but not on the dashboard",
-      "firstSeen": "2026-11-25",
-      "lastPosted": "2026-12-07"
-    },
     "eyeshadow-quads-drop-2|oos:us:TVG6740": {
       "rank": 0,
       "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) is out of stock in US (.com)",
       "firstSeen": "2026-12-08",
       "lastPosted": "2026-12-08"
-    },
-    "berry-collection|oos:us:TVG407": {
-      "rank": 0,
-      "title": "Liliana (Sheer Strength\u00ae Lip-Plumping Peptide Gloss) is out of stock in US (.com)",
-      "firstSeen": "2026-12-04",
-      "lastPosted": "2026-12-07"
     },
     "berry-collection|oos:ca:TVG4560": {
       "rank": 0,
@@ -84,15 +72,21 @@
     },
     "beb-grace-hope|oos-soon:us:TVG6660": {
       "rank": 1,
-      "title": "Hope (Brilliant Eye Brightener\u2122) runs out in US (.com) in ~6 days",
+      "title": "Hope (Brilliant Eye Brightener\u2122) runs out in US (.com) in ~3 days",
       "firstSeen": "2026-12-01",
       "lastPosted": "2026-12-07"
     },
-    "beb-grace-hope|recent-behind:TVG6670": {
+    "eyeshadow-quads-drop-2|oos-soon:ca:TVG6740": {
+      "rank": 1,
+      "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) runs out in Canada (.ca) in ~15 days",
+      "firstSeen": "2026-12-10",
+      "lastPosted": "2026-12-10"
+    },
+    "eyeshadow-quads-drop-2|recent-behind:TVG6740": {
       "rank": 3,
-      "title": "Grace (Brilliant Eye Brightener\u2122) is behind plan over the last 7 days",
-      "firstSeen": "2026-11-11",
-      "lastPosted": "2026-12-07"
+      "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) is behind plan over the last 7 days",
+      "firstSeen": "2026-12-10",
+      "lastPosted": "2026-12-10"
     },
     "psl-pout-hero|recent-behind:TBB013": {
       "rank": 3,
@@ -114,8 +108,8 @@
     }
   },
   "resolvedToday": [
-    "Signature Plums (Focus Eyeshadow\u2122 Palette) runs out in Canada (.ca) in ~18 days",
-    "Joy (Triple Threat\u2122 Highlighter Stick) runs out in US (.com) in ~19 days",
-    "The whole launch is pacing behind plan"
+    "Holiday Phase 3: Cyber 5 Begins is live but not on the dashboard",
+    "Liliana (Sheer Strength\u00ae Lip-Plumping Peptide Gloss) is out of stock in US (.com)",
+    "Grace (Brilliant Eye Brightener\u2122) is behind plan over the last 7 days"
   ]
 }
