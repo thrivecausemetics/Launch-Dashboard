@@ -5,10 +5,10 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-10",
+  "lastRun": "2026-12-11",
   "rulesVersion": 2,
   "lastDigest": "2026-12-07",
-  "dataCutoff": "2026-12-09",
+  "dataCutoff": "2026-12-10",
   "alerts": {
     "gap|Giving Tuesday": {
       "rank": -1,
@@ -72,13 +72,13 @@
     },
     "beb-grace-hope|oos-soon:us:TVG6660": {
       "rank": 1,
-      "title": "Hope (Brilliant Eye Brightener\u2122) runs out in US (.com) in ~3 days",
+      "title": "Hope (Brilliant Eye Brightener\u2122) runs out in US (.com) in ~2 days",
       "firstSeen": "2026-12-01",
       "lastPosted": "2026-12-07"
     },
     "eyeshadow-quads-drop-2|oos-soon:ca:TVG6740": {
       "rank": 1,
-      "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) runs out in Canada (.ca) in ~15 days",
+      "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) runs out in Canada (.ca) in ~13 days",
       "firstSeen": "2026-12-10",
       "lastPosted": "2026-12-10"
     },
@@ -107,9 +107,5 @@
       "lastPosted": "2026-12-07"
     }
   },
-  "resolvedToday": [
-    "Holiday Phase 3: Cyber 5 Begins is live but not on the dashboard",
-    "Liliana (Sheer Strength\u00ae Lip-Plumping Peptide Gloss) is out of stock in US (.com)",
-    "Grace (Brilliant Eye Brightener\u2122) is behind plan over the last 7 days"
-  ]
+  "resolvedToday": []
 }
