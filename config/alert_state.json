@@ -5,10 +5,10 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-11",
+  "lastRun": "2026-12-12",
   "rulesVersion": 2,
   "lastDigest": "2026-12-07",
-  "dataCutoff": "2026-12-10",
+  "dataCutoff": "2026-12-11",
   "alerts": {
     "gap|Giving Tuesday": {
       "rank": -1,
@@ -26,18 +26,6 @@
       "rank": -1,
       "title": "Cyber Monday is live but not on the dashboard",
       "firstSeen": "2026-11-30",
-      "lastPosted": "2026-12-07"
-    },
-    "gap|Black Friday": {
-      "rank": -1,
-      "title": "Black Friday is live but not on the dashboard",
-      "firstSeen": "2026-11-27",
-      "lastPosted": "2026-12-07"
-    },
-    "gap|IRL Black Friday Event": {
-      "rank": -1,
-      "title": "IRL Black Friday Event is live but not on the dashboard",
-      "firstSeen": "2026-11-27",
       "lastPosted": "2026-12-07"
     },
     "eyeshadow-quads-drop-2|oos:us:TVG6740": {
@@ -70,17 +58,17 @@
       "firstSeen": "2026-09-09",
       "lastPosted": "2026-12-07"
     },
-    "beb-grace-hope|oos-soon:us:TVG6660": {
-      "rank": 1,
-      "title": "Hope (Brilliant Eye Brightener\u2122) runs out in US (.com) in ~2 days",
-      "firstSeen": "2026-12-01",
-      "lastPosted": "2026-12-07"
-    },
     "eyeshadow-quads-drop-2|oos-soon:ca:TVG6740": {
       "rank": 1,
-      "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) runs out in Canada (.ca) in ~13 days",
+      "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) runs out in Canada (.ca) in ~8 days",
       "firstSeen": "2026-12-10",
       "lastPosted": "2026-12-10"
+    },
+    "berry-collection|oos-soon:us:TVG407": {
+      "rank": 1,
+      "title": "Liliana (Sheer Strength\u00ae Lip-Plumping Peptide Gloss) runs out in US (.com) in ~17 days",
+      "firstSeen": "2026-12-12",
+      "lastPosted": "2026-12-12"
     },
     "eyeshadow-quads-drop-2|recent-behind:TVG6740": {
       "rank": 3,
@@ -107,5 +95,9 @@
       "lastPosted": "2026-12-07"
     }
   },
-  "resolvedToday": []
+  "resolvedToday": [
+    "Black Friday is live but not on the dashboard",
+    "IRL Black Friday Event is live but not on the dashboard",
+    "Hope (Brilliant Eye Brightener\u2122) runs out in US (.com) in ~2 days"
+  ]
 }
