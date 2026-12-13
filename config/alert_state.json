@@ -5,11 +5,17 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-12",
+  "lastRun": "2026-12-13",
   "rulesVersion": 2,
   "lastDigest": "2026-12-07",
-  "dataCutoff": "2026-12-11",
+  "dataCutoff": "2026-12-12",
   "alerts": {
+    "gap|[US/CA] 12/12 to 12/13 | SURPRISE! 20% off sitewide + free shipping with Code SURPRISE20 (CA free shipping over C$49)": {
+      "rank": -1,
+      "title": "[US/CA] 12/12 to 12/13 | SURPRISE! 20% off sitewide + free shipping with Code SURPRISE20 (CA free shipping over C$49) is live but not on the dashboard",
+      "firstSeen": "2026-12-13",
+      "lastPosted": "2026-12-13"
+    },
     "gap|Giving Tuesday": {
       "rank": -1,
       "title": "Giving Tuesday is live but not on the dashboard",
@@ -27,6 +33,12 @@
       "title": "Cyber Monday is live but not on the dashboard",
       "firstSeen": "2026-11-30",
       "lastPosted": "2026-12-07"
+    },
+    "beb-grace-hope|oos:us:TVG6660": {
+      "rank": 0,
+      "title": "Hope (Brilliant Eye Brightener\u2122) is out of stock in US (.com)",
+      "firstSeen": "2026-12-13",
+      "lastPosted": "2026-12-13"
     },
     "eyeshadow-quads-drop-2|oos:us:TVG6740": {
       "rank": 0,
@@ -58,17 +70,29 @@
       "firstSeen": "2026-09-09",
       "lastPosted": "2026-12-07"
     },
+    "beb-grace-hope|oos-soon:ca:TVG6670": {
+      "rank": 1,
+      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~21 days",
+      "firstSeen": "2026-12-13",
+      "lastPosted": "2026-12-13"
+    },
     "eyeshadow-quads-drop-2|oos-soon:ca:TVG6740": {
       "rank": 1,
-      "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) runs out in Canada (.ca) in ~8 days",
+      "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) runs out in Canada (.ca) in ~6 days",
       "firstSeen": "2026-12-10",
       "lastPosted": "2026-12-10"
     },
     "berry-collection|oos-soon:us:TVG407": {
       "rank": 1,
-      "title": "Liliana (Sheer Strength\u00ae Lip-Plumping Peptide Gloss) runs out in US (.com) in ~17 days",
+      "title": "Liliana (Sheer Strength\u00ae Lip-Plumping Peptide Gloss) runs out in US (.com) in ~4 days",
       "firstSeen": "2026-12-12",
       "lastPosted": "2026-12-12"
+    },
+    "lasting-mark-lip-stain|oos-soon:us:TVG7250": {
+      "rank": 1,
+      "title": "Daniella (Lasting Mark\u2122 Lip-Defining Stain) runs out in US (.com) in ~17 days",
+      "firstSeen": "2026-12-13",
+      "lastPosted": "2026-12-13"
     },
     "eyeshadow-quads-drop-2|recent-behind:TVG6740": {
       "rank": 3,
@@ -95,9 +119,5 @@
       "lastPosted": "2026-12-07"
     }
   },
-  "resolvedToday": [
-    "Black Friday is live but not on the dashboard",
-    "IRL Black Friday Event is live but not on the dashboard",
-    "Hope (Brilliant Eye Brightener\u2122) runs out in US (.com) in ~2 days"
-  ]
+  "resolvedToday": []
 }
