@@ -5,10 +5,10 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-14",
+  "lastRun": "2026-12-15",
   "rulesVersion": 2,
   "lastDigest": "2026-12-14",
-  "dataCutoff": "2026-12-13",
+  "dataCutoff": "2026-12-14",
   "alerts": {
     "gap|[US/CA] 12/12 to 12/13 | SURPRISE! 20% off sitewide + free shipping with Code SURPRISE20 (CA free shipping over C$49)": {
       "rank": -1,
@@ -28,12 +28,6 @@
       "firstSeen": "2026-12-01",
       "lastPosted": "2026-12-14"
     },
-    "gap|Cyber Monday": {
-      "rank": -1,
-      "title": "Cyber Monday is live but not on the dashboard",
-      "firstSeen": "2026-11-30",
-      "lastPosted": "2026-12-14"
-    },
     "beb-grace-hope|oos:us:TVG6660": {
       "rank": 0,
       "title": "Hope (Brilliant Eye Brightener\u2122) is out of stock in US (.com)",
@@ -51,6 +45,12 @@
       "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) is out of stock in US (.com)",
       "firstSeen": "2026-12-08",
       "lastPosted": "2026-12-14"
+    },
+    "berry-collection|oos:us:TVG407": {
+      "rank": 0,
+      "title": "Liliana (Sheer Strength\u00ae Lip-Plumping Peptide Gloss) is out of stock in US (.com)",
+      "firstSeen": "2026-12-15",
+      "lastPosted": "2026-12-15"
     },
     "berry-collection|oos:ca:TVG4560": {
       "rank": 0,
@@ -78,13 +78,13 @@
     },
     "beb-grace-hope|oos-soon:ca:TVG6670": {
       "rank": 1,
-      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~14 days",
+      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~13 days",
       "firstSeen": "2026-12-13",
       "lastPosted": "2026-12-14"
     },
     "triple-threat-reform|oos-soon:us:TVG7170": {
       "rank": 1,
-      "title": "Nina (Triple Threat\u2122 Blush Stick) runs out in US (.com) in ~13 days",
+      "title": "Nina (Triple Threat\u2122 Blush Stick) runs out in US (.com) in ~12 days",
       "firstSeen": "2026-12-14",
       "lastPosted": "2026-12-14"
     },
@@ -120,7 +120,6 @@
     }
   },
   "resolvedToday": [
-    "Signature Plums (Focus Eyeshadow\u2122 Palette) runs out in Canada (.ca) in ~6 days",
-    "Liliana (Sheer Strength\u00ae Lip-Plumping Peptide Gloss) runs out in US (.com) in ~4 days"
+    "Cyber Monday is live but not on the dashboard"
   ]
 }
