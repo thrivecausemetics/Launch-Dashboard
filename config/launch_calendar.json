@@ -138,16 +138,6 @@
       "completed": false,
       "asana_gid": "1219335039693251",
       "asana_url": "https://app.asana.com/1/15251267373658/project/1216777821260255/task/1219335039693251"
-    },
-    {
-      "name": "[US/CA] 12/12 to 12/13 | SURPRISE! 20% off sitewide + free shipping with Code SURPRISE20 (CA free shipping over C$49)",
-      "slug": "us-ca-12-12-to-12-13-surprise-20-off-sitewide-free-shipping-with-code-surprise20-ca-free-shipping-over-c-49",
-      "launch_date": "2026-12-13",
-      "internal_date": null,
-      "section": "GTM Campaigns",
-      "completed": false,
-      "asana_gid": "1219989607707163",
-      "asana_url": "https://app.asana.com/1/15251267373658/project/1120057103120203/task/1219989607707163"
     }
   ],
   "learnings_by_gid": {},
@@ -220,12 +210,6 @@
       "launch_date": "2026-12-01",
       "section": "GTM Campaigns",
       "asana_url": "https://app.asana.com/1/15251267373658/project/1216777821260255/task/1219335039693251"
-    },
-    {
-      "name": "[US/CA] 12/12 to 12/13 | SURPRISE! 20% off sitewide + free shipping with Code SURPRISE20 (CA free shipping over C$49)",
-      "launch_date": "2026-12-13",
-      "section": "GTM Campaigns",
-      "asana_url": "https://app.asana.com/1/15251267373658/project/1120057103120203/task/1219989607707163"
     }
   ],
   "config_without_asana_gid": [

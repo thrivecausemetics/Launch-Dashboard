@@ -5,17 +5,11 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-16",
+  "lastRun": "2026-12-17",
   "rulesVersion": 2,
   "lastDigest": "2026-12-14",
-  "dataCutoff": "2026-12-15",
+  "dataCutoff": "2026-12-16",
   "alerts": {
-    "gap|[US/CA] 12/12 to 12/13 | SURPRISE! 20% off sitewide + free shipping with Code SURPRISE20 (CA free shipping over C$49)": {
-      "rank": -1,
-      "title": "[US/CA] 12/12 to 12/13 | SURPRISE! 20% off sitewide + free shipping with Code SURPRISE20 (CA free shipping over C$49) is live but not on the dashboard",
-      "firstSeen": "2026-12-13",
-      "lastPosted": "2026-12-14"
-    },
     "beb-grace-hope|oos:us:TVG6660": {
       "rank": 0,
       "title": "Hope (Brilliant Eye Brightener\u2122) is out of stock in US (.com)",
@@ -66,19 +60,19 @@
     },
     "beb-grace-hope|oos-soon:ca:TVG6670": {
       "rank": 1,
-      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~15 days",
+      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~14 days",
       "firstSeen": "2026-12-13",
       "lastPosted": "2026-12-14"
     },
     "triple-threat-reform|oos-soon:us:TVG7170": {
       "rank": 1,
-      "title": "Nina (Triple Threat\u2122 Blush Stick) runs out in US (.com) in ~12 days",
+      "title": "Nina (Triple Threat\u2122 Blush Stick) runs out in US (.com) in ~11 days",
       "firstSeen": "2026-12-14",
       "lastPosted": "2026-12-14"
     },
     "lasting-mark-lip-stain|oos-soon:us:TVG7250": {
       "rank": 1,
-      "title": "Daniella (Lasting Mark\u2122 Lip-Defining Stain) runs out in US (.com) in ~10 days",
+      "title": "Daniella (Lasting Mark\u2122 Lip-Defining Stain) runs out in US (.com) in ~9 days",
       "firstSeen": "2026-12-13",
       "lastPosted": "2026-12-14"
     },
@@ -108,7 +102,6 @@
     }
   },
   "resolvedToday": [
-    "Giving Tuesday is live but not on the dashboard",
-    "Holiday Phase 4: Ecomm Bag GWP Drops is live but not on the dashboard"
+    "[US/CA] 12/12 to 12/13 | SURPRISE! 20% off sitewide + free shipping with Code SURPRISE20 (CA free shipping over C$49) is live but not on the dashboard"
   ]
 }
