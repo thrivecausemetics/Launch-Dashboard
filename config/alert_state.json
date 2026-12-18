@@ -5,10 +5,10 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-17",
+  "lastRun": "2026-12-18",
   "rulesVersion": 2,
   "lastDigest": "2026-12-14",
-  "dataCutoff": "2026-12-16",
+  "dataCutoff": "2026-12-17",
   "alerts": {
     "beb-grace-hope|oos:us:TVG6660": {
       "rank": 0,
@@ -20,12 +20,6 @@
       "rank": 0,
       "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) is out of stock in Canada (.ca)",
       "firstSeen": "2026-12-14",
-      "lastPosted": "2026-12-14"
-    },
-    "eyeshadow-quads-drop-2|oos:us:TVG6740": {
-      "rank": 0,
-      "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) is out of stock in US (.com)",
-      "firstSeen": "2026-12-08",
       "lastPosted": "2026-12-14"
     },
     "berry-collection|oos:us:TVG407": {
@@ -76,6 +70,12 @@
       "firstSeen": "2026-12-13",
       "lastPosted": "2026-12-14"
     },
+    "beb-grace-hope|recent-behind:TVG6660": {
+      "rank": 3,
+      "title": "Hope (Brilliant Eye Brightener\u2122) is behind plan over the last 7 days",
+      "firstSeen": "2026-12-18",
+      "lastPosted": "2026-12-18"
+    },
     "eyeshadow-quads-drop-2|recent-behind:TVG6740": {
       "rank": 3,
       "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) is behind plan over the last 7 days",
@@ -88,12 +88,6 @@
       "firstSeen": "2026-12-05",
       "lastPosted": "2026-12-14"
     },
-    "lasting-mark-lip-stain|recent-behind:TVG7230": {
-      "rank": 3,
-      "title": "Li (Lasting Mark\u2122 Lip-Defining Stain) is behind plan over the last 7 days",
-      "firstSeen": "2026-12-08",
-      "lastPosted": "2026-12-14"
-    },
     "psl-pout-hero|pacing": {
       "rank": 4,
       "title": "The whole launch is pacing behind plan",
@@ -102,6 +96,7 @@
     }
   },
   "resolvedToday": [
-    "[US/CA] 12/12 to 12/13 | SURPRISE! 20% off sitewide + free shipping with Code SURPRISE20 (CA free shipping over C$49) is live but not on the dashboard"
+    "Signature Plums (Focus Eyeshadow\u2122 Palette) is out of stock in US (.com)",
+    "Li (Lasting Mark\u2122 Lip-Defining Stain) is behind plan over the last 7 days"
   ]
 }
