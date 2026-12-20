@@ -5,10 +5,10 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-19",
+  "lastRun": "2026-12-20",
   "rulesVersion": 2,
   "lastDigest": "2026-12-14",
-  "dataCutoff": "2026-12-18",
+  "dataCutoff": "2026-12-19",
   "alerts": {
     "beb-grace-hope|oos:us:TVG6660": {
       "rank": 0,
@@ -40,40 +40,16 @@
       "firstSeen": "2026-09-24",
       "lastPosted": "2026-12-14"
     },
-    "lasting-mark-lip-stain|oos:ca:TVG7220": {
-      "rank": 0,
-      "title": "Brandy (Lasting Mark\u2122 Lip-Defining Stain) is out of stock in Canada (.ca)",
-      "firstSeen": "2026-11-10",
-      "lastPosted": "2026-12-14"
-    },
-    "lasting-mark-lip-stain|oos:us:TVG7220": {
-      "rank": 0,
-      "title": "Brandy (Lasting Mark\u2122 Lip-Defining Stain) is out of stock in US (.com)",
-      "firstSeen": "2026-11-08",
-      "lastPosted": "2026-12-14"
-    },
-    "lasting-mark-lip-stain|oos:ca:TVG7250": {
-      "rank": 0,
-      "title": "Daniella (Lasting Mark\u2122 Lip-Defining Stain) is out of stock in Canada (.ca)",
-      "firstSeen": "2026-09-09",
-      "lastPosted": "2026-12-14"
-    },
     "beb-grace-hope|oos-soon:ca:TVG6670": {
       "rank": 1,
-      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~14 days",
+      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~17 days",
       "firstSeen": "2026-12-13",
       "lastPosted": "2026-12-14"
     },
     "triple-threat-reform|oos-soon:us:TVG7170": {
       "rank": 1,
-      "title": "Nina (Triple Threat\u2122 Blush Stick) runs out in US (.com) in ~11 days",
+      "title": "Nina (Triple Threat\u2122 Blush Stick) runs out in US (.com) in ~14 days",
       "firstSeen": "2026-12-14",
-      "lastPosted": "2026-12-14"
-    },
-    "lasting-mark-lip-stain|oos-soon:us:TVG7250": {
-      "rank": 1,
-      "title": "Daniella (Lasting Mark\u2122 Lip-Defining Stain) runs out in US (.com) in ~9 days",
-      "firstSeen": "2026-12-13",
       "lastPosted": "2026-12-14"
     },
     "beb-grace-hope|recent-behind:TVG6660": {
@@ -107,5 +83,10 @@
       "lastPosted": "2026-12-14"
     }
   },
-  "resolvedToday": []
+  "resolvedToday": [
+    "Brandy (Lasting Mark\u2122 Lip-Defining Stain) is out of stock in Canada (.ca)",
+    "Brandy (Lasting Mark\u2122 Lip-Defining Stain) is out of stock in US (.com)",
+    "Daniella (Lasting Mark\u2122 Lip-Defining Stain) is out of stock in Canada (.ca)",
+    "Daniella (Lasting Mark\u2122 Lip-Defining Stain) runs out in US (.com) in ~9 days"
+  ]
 }
