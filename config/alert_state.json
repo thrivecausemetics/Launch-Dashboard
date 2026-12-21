@@ -5,88 +5,80 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-20",
+  "lastRun": "2026-12-21",
   "rulesVersion": 2,
-  "lastDigest": "2026-12-14",
-  "dataCutoff": "2026-12-19",
+  "lastDigest": "2026-12-21",
+  "dataCutoff": "2026-12-20",
   "alerts": {
     "beb-grace-hope|oos:us:TVG6660": {
       "rank": 0,
       "title": "Hope (Brilliant Eye Brightener\u2122) is out of stock in US (.com)",
       "firstSeen": "2026-12-13",
-      "lastPosted": "2026-12-14"
+      "lastPosted": "2026-12-21"
     },
     "eyeshadow-quads-drop-2|oos:ca:TVG6740": {
       "rank": 0,
       "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) is out of stock in Canada (.ca)",
       "firstSeen": "2026-12-14",
-      "lastPosted": "2026-12-14"
+      "lastPosted": "2026-12-21"
     },
     "eyeshadow-quads-drop-2|oos:us:TVG6740": {
       "rank": 0,
       "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) is out of stock in US (.com)",
       "firstSeen": "2026-12-19",
-      "lastPosted": "2026-12-19"
+      "lastPosted": "2026-12-21"
     },
     "berry-collection|oos:us:TVG407": {
       "rank": 0,
       "title": "Liliana (Sheer Strength\u00ae Lip-Plumping Peptide Gloss) is out of stock in US (.com)",
       "firstSeen": "2026-12-15",
-      "lastPosted": "2026-12-15"
+      "lastPosted": "2026-12-21"
     },
     "berry-collection|oos:ca:TVG4560": {
       "rank": 0,
       "title": "Rosa (EmpowerMatte\u2122 Precision Lipstick Crayon) is out of stock in Canada (.ca)",
       "firstSeen": "2026-09-24",
-      "lastPosted": "2026-12-14"
-    },
-    "beb-grace-hope|oos-soon:ca:TVG6670": {
-      "rank": 1,
-      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~17 days",
-      "firstSeen": "2026-12-13",
-      "lastPosted": "2026-12-14"
-    },
-    "triple-threat-reform|oos-soon:us:TVG7170": {
-      "rank": 1,
-      "title": "Nina (Triple Threat\u2122 Blush Stick) runs out in US (.com) in ~14 days",
-      "firstSeen": "2026-12-14",
-      "lastPosted": "2026-12-14"
+      "lastPosted": "2026-12-21"
     },
     "beb-grace-hope|recent-behind:TVG6660": {
       "rank": 3,
       "title": "Hope (Brilliant Eye Brightener\u2122) is behind plan over the last 7 days",
       "firstSeen": "2026-12-18",
-      "lastPosted": "2026-12-18"
+      "lastPosted": "2026-12-21"
+    },
+    "beb-grace-hope|recent-behind:TVG6670": {
+      "rank": 3,
+      "title": "Grace (Brilliant Eye Brightener\u2122) is behind plan over the last 7 days",
+      "firstSeen": "2026-12-21",
+      "lastPosted": "2026-12-21"
     },
     "eyeshadow-quads-drop-2|recent-behind:TVG6740": {
       "rank": 3,
       "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) is behind plan over the last 7 days",
       "firstSeen": "2026-12-10",
-      "lastPosted": "2026-12-14"
+      "lastPosted": "2026-12-21"
     },
     "psl-pout-hero|recent-behind:TBB013": {
       "rank": 3,
       "title": "Pumpkin Spice Latte (Pout Hero\u2122 Liquid Balm Lip Treatment) is behind plan over the last 7 days",
       "firstSeen": "2026-12-05",
-      "lastPosted": "2026-12-14"
+      "lastPosted": "2026-12-21"
     },
     "beb-grace-hope|pacing": {
       "rank": 4,
       "title": "The whole launch is pacing behind plan",
       "firstSeen": "2026-12-19",
-      "lastPosted": "2026-12-19"
+      "lastPosted": "2026-12-21"
     },
     "psl-pout-hero|pacing": {
       "rank": 4,
       "title": "The whole launch is pacing behind plan",
       "firstSeen": "2026-12-05",
-      "lastPosted": "2026-12-14"
+      "lastPosted": "2026-12-21"
     }
   },
   "resolvedToday": [
-    "Brandy (Lasting Mark\u2122 Lip-Defining Stain) is out of stock in Canada (.ca)",
-    "Brandy (Lasting Mark\u2122 Lip-Defining Stain) is out of stock in US (.com)",
-    "Daniella (Lasting Mark\u2122 Lip-Defining Stain) is out of stock in Canada (.ca)",
-    "Daniella (Lasting Mark\u2122 Lip-Defining Stain) runs out in US (.com) in ~9 days"
+    "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~17 days",
+    "Nina (Triple Threat\u2122 Blush Stick) runs out in US (.com) in ~14 days"
   ]
 }
