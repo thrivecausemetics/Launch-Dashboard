@@ -5,10 +5,10 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-24",
+  "lastRun": "2026-12-25",
   "rulesVersion": 2,
   "lastDigest": "2026-12-21",
-  "dataCutoff": "2026-12-23",
+  "dataCutoff": "2026-12-24",
   "alerts": {
     "eyeshadow-quads-drop-2|oos:ca:TVG6740": {
       "rank": 0,
@@ -36,13 +36,7 @@
     },
     "beb-grace-hope|atc-drop:TVG6660": {
       "rank": 2,
-      "title": "Hope (Brilliant Eye Brightener\u2122) add-to-cart rate fell to 3.0%",
-      "firstSeen": "2026-12-22",
-      "lastPosted": "2026-12-22"
-    },
-    "beb-grace-hope|atc-drop:TVG6670": {
-      "rank": 2,
-      "title": "Grace (Brilliant Eye Brightener\u2122) add-to-cart rate fell to 16.8%",
+      "title": "Hope (Brilliant Eye Brightener\u2122) add-to-cart rate fell to 3.5%",
       "firstSeen": "2026-12-22",
       "lastPosted": "2026-12-22"
     },
@@ -90,6 +84,6 @@
     }
   },
   "resolvedToday": [
-    "Hope (Brilliant Eye Brightener\u2122) is out of stock in US (.com)"
+    "Grace (Brilliant Eye Brightener\u2122) add-to-cart rate fell to 16.8%"
   ]
 }
