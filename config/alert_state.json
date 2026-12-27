@@ -5,11 +5,17 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-26",
+  "lastRun": "2026-12-27",
   "rulesVersion": 2,
   "lastDigest": "2026-12-21",
-  "dataCutoff": "2026-12-25",
+  "dataCutoff": "2026-12-26",
   "alerts": {
+    "beb-grace-hope|oos:us:TVG6660": {
+      "rank": 0,
+      "title": "Hope (Brilliant Eye Brightener\u2122) is out of stock in US (.com)",
+      "firstSeen": "2026-12-27",
+      "lastPosted": "2026-12-27"
+    },
     "eyeshadow-quads-drop-2|oos:ca:TVG6740": {
       "rank": 0,
       "title": "Signature Plums (Focus Eyeshadow\u2122 Palette) is out of stock in Canada (.ca)",
@@ -33,6 +39,12 @@
       "title": "Rosa (EmpowerMatte\u2122 Precision Lipstick Crayon) is out of stock in Canada (.ca)",
       "firstSeen": "2026-09-24",
       "lastPosted": "2026-12-21"
+    },
+    "beb-grace-hope|oos-soon:ca:TVG6670": {
+      "rank": 1,
+      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~15 days",
+      "firstSeen": "2026-12-27",
+      "lastPosted": "2026-12-27"
     },
     "beb-grace-hope|recent-behind:TVG6660": {
       "rank": 3,
@@ -77,7 +89,5 @@
       "lastPosted": "2026-12-21"
     }
   },
-  "resolvedToday": [
-    "Hope (Brilliant Eye Brightener\u2122) add-to-cart rate fell to 3.5%"
-  ]
+  "resolvedToday": []
 }
