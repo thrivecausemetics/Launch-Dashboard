@@ -5,10 +5,10 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-28",
+  "lastRun": "2026-12-29",
   "rulesVersion": 2,
   "lastDigest": "2026-12-28",
-  "dataCutoff": "2026-12-27",
+  "dataCutoff": "2026-12-28",
   "alerts": {
     "eyeshadow-quads-drop-2|oos:ca:TVG6740": {
       "rank": 0,
@@ -36,7 +36,7 @@
     },
     "beb-grace-hope|oos-soon:ca:TVG6670": {
       "rank": 1,
-      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~14 days",
+      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~15 days",
       "firstSeen": "2026-12-27",
       "lastPosted": "2026-12-28"
     },
@@ -70,12 +70,6 @@
       "firstSeen": "2026-12-19",
       "lastPosted": "2026-12-28"
     },
-    "eyeshadow-quads-drop-2|pacing": {
-      "rank": 4,
-      "title": "The whole launch is pacing behind plan",
-      "firstSeen": "2026-12-22",
-      "lastPosted": "2026-12-28"
-    },
     "psl-pout-hero|pacing": {
       "rank": 4,
       "title": "The whole launch is pacing behind plan",
@@ -84,6 +78,6 @@
     }
   },
   "resolvedToday": [
-    "Hope (Brilliant Eye Brightener\u2122) is out of stock in US (.com)"
+    "The whole launch is pacing behind plan"
   ]
 }
