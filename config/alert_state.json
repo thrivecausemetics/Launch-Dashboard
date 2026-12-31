@@ -5,10 +5,10 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2026-12-30",
+  "lastRun": "2026-12-31",
   "rulesVersion": 2,
   "lastDigest": "2026-12-28",
-  "dataCutoff": "2026-12-29",
+  "dataCutoff": "2026-12-30",
   "alerts": {
     "eyeshadow-quads-drop-2|oos:ca:TVG6740": {
       "rank": 0,
