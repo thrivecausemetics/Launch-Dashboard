@@ -5,10 +5,10 @@
     "standing alert is not re-posted every morning. Delete an entry to",
     "make that alert fire again on the next run."
   ],
-  "lastRun": "2027-01-01",
+  "lastRun": "2027-01-02",
   "rulesVersion": 2,
   "lastDigest": "2026-12-28",
-  "dataCutoff": "2026-12-31",
+  "dataCutoff": "2027-01-01",
   "alerts": {
     "eyeshadow-quads-drop-2|oos:ca:TVG6740": {
       "rank": 0,
@@ -36,15 +36,9 @@
     },
     "beb-grace-hope|oos-soon:ca:TVG6670": {
       "rank": 1,
-      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~14 days",
+      "title": "Grace (Brilliant Eye Brightener\u2122) runs out in Canada (.ca) in ~13 days",
       "firstSeen": "2026-12-27",
       "lastPosted": "2026-12-28"
-    },
-    "berry-collection|atc-drop:TVG629": {
-      "rank": 2,
-      "title": "Cindy (Brilliant Eye Brightener\u2122) add-to-cart rate fell to 16.2%",
-      "firstSeen": "2027-01-01",
-      "lastPosted": "2027-01-01"
     },
     "beb-grace-hope|recent-behind:TVG6660": {
       "rank": 3,
@@ -78,6 +72,6 @@
     }
   },
   "resolvedToday": [
-    "The whole launch is pacing behind plan"
+    "Cindy (Brilliant Eye Brightener\u2122) add-to-cart rate fell to 16.2%"
   ]
 }
